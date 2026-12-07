@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tool-schema-compatibility-audit",
+  "version": "0.1.0",
+  "description": "Check MCP tool JSON schemas against documented model provider requirements.",
+  "author": { "name": "Jeremy Carter" },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MCP Tool Schema Compatibility Audit",
+        "shortDescription": "Check provider schema rules",
+        "longDescription": "Checks supplied MCP tool input schemas against documented OpenAI Responses strict-mode requirements, Gemini legacy function-calling risks, and JSON Schema structural rules. It returns field-level findings with sources and does not call provider APIs or guarantee runtime acceptance.",
+        "developerName": "Jeremy Carter",
+        "category": "Developer Tools",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": "Check these MCP tool input schemas for provider compatibility. I removed secrets and proprietary details."
+      }
+    }
+  }
+}
